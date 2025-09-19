@@ -1,0 +1,92 @@
+/* Fuente general */
+body {
+  margin: 0;
+  font-family: 'Open Sans', sans-serif;
+  background: #fff;
+}
+
+/* Contenedor principal (lado izquierdo y derecho) */
+.container {
+  display: flex;
+  height: 100vh;
+  align-items: center;
+  justify-content: space-around;
+  padding: 20px;
+}
+
+.text{
+    text-align: left;
+}
+
+/* Sección izquierda */
+.left {
+  flex: 1;
+  text-align: center;
+}
+
+.left .logo {
+  width: 100px;
+  margin-bottom: 10px;
+}
+
+.left h1 {
+  font-size: 20px;
+  font-weight: 400;
+  margin-bottom: 30px;
+}
+
+.left h2 {
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+/* Sección derecha (login) */
+.right {
+  flex: 1;
+  max-width: 500px;
+  background-color: #8a3d3d; /* color rojo vino */
+  padding: 100px;
+  border-radius: 10px;
+  color: white;
+  text-align: center;
+}
+
+.header-right {
+  text-align: right;
+  margin-bottom: 10px;
+  margin-top: 0;
+  padding-left: 10px; /* separación del borde derecho */
+}
+
+.right h2 {
+  margin: 0 0 30px;
+  font-weight: 600;
+}
+
+/* Inputs y botón */
+form input {
+  display: block;
+  width: 80%;
+  margin: 15px auto;
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  border-radius: 3px;
+}
+
+form button {
+  background-color: #6e1e1e;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+form button:hover {
+  background-color: #5a1717;
+}
